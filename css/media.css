@@ -1,0 +1,79 @@
+@media screen and (min-width: 576px) {
+  main .container {
+    padding-block: 32px !important;
+  }
+  /*     Header    */
+  .nav-height {
+    height: 80px;
+  }
+  header .logo .icon {
+    width: 44px;
+    height: 44px;
+  }
+  h1 {
+    font-size: 24px !important;
+    line-height: 1.33333 !important;
+  }
+  .logo p {
+    font-size: 12px;
+    line-height: 1.33333;
+  }
+  .add {
+    gap: 12px !important;
+  }
+  .add-btn {
+    padding: 10px 20px;
+  }
+  .profile {
+    width: 40px;
+    height: 40px;
+  }
+  /*     Main Content    */
+  /*   Stats Card   */
+  .stats .col {
+    max-width: calc(50% - 8px);
+    padding: 20px !important;
+  }
+  .stats .icon {
+    width: 48px;
+    height: 48px;
+  }
+  .stats .icon i {
+    font-size: 14px !important;
+    line-height: 1.42857 !important;
+  }
+  .stat-name {
+    font-size: 12px;
+    line-height: 1.33333;
+  }
+  .stat-number {
+    font-size: 24px !important;
+    line-height: 1.33333 !important;
+  }
+  /*     All Contacts    */
+  .contact-header h2 {
+    font-size: 31px;
+    line-height: 1.2;
+  }
+  /*    Contacts    */
+  .contacts .col {
+    max-width: calc(50% - 8px);
+  }
+  /* Mobile Favorites & Emergency */
+  .m-fav-emerg .favorites-contacts a,
+  .m-fav-emerg .emergency-contacts a {
+    max-width: calc(50% - 4px);
+  }
+}
+@media screen and (min-width: 768px) {
+  /*     Main Content    */
+  /*   Stats Card   */
+  .stats .col {
+    max-width: calc(33.3333% - 10.67px);
+  }
+}
+@media screen and (min-width: 992px) {
+  .container {
+    padding-inline: 32px !important;
+  }
+}
